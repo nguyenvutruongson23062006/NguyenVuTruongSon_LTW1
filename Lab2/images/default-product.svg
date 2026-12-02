@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="title description">
+  <title id="title">Ảnh sản phẩm công nghệ mặc định</title>
+  <desc id="description">Minh họa laptop, điện thoại và tai nghe trên nền xanh nhạt</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef5ff"/>
+      <stop offset="1" stop-color="#d9e8ff"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3484f5"/>
+      <stop offset="1" stop-color="#123e87"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#background)"/>
+  <circle cx="400" cy="300" r="205" fill="#ffffff" opacity=".55"/>
+  <g stroke="#183b70" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="185" y="155" width="390" height="265" rx="22" fill="#263b59" stroke-width="12"/>
+    <rect x="205" y="175" width="350" height="220" rx="10" fill="url(#screen)" stroke="none"/>
+    <path d="M160 430h440l-38 35H198z" fill="#b8c9e2" stroke-width="10"/>
+    <path d="M337 430h86l12 15H325z" fill="#829bbd" stroke="none"/>
+    <rect x="530" y="305" width="100" height="185" rx="20" fill="#ffffff" stroke-width="10"/>
+    <rect x="541" y="328" width="78" height="130" rx="8" fill="url(#screen)" stroke="none"/>
+    <circle cx="580" cy="473" r="6" fill="#829bbd" stroke="none"/>
+    <path d="M250 270c0-58 47-105 105-105s105 47 105 105v28h-32v-28c0-40-33-73-73-73s-73 33-73 73v28h-32z" fill="#ffffff" stroke-width="11"/>
+    <rect x="238" y="280" width="46" height="90" rx="19" fill="#3484f5" stroke-width="9"/>
+    <rect x="426" y="280" width="46" height="90" rx="19" fill="#3484f5" stroke-width="9"/>
+  </g>
+  <path d="M240 225h90M240 250h135M240 275h65" stroke="#ffffff" stroke-width="10" opacity=".6" stroke-linecap="round"/>
+</svg>

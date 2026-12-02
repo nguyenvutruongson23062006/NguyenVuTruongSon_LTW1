@@ -60,7 +60,7 @@
     $menus = ["Trang chủ", "Sản phẩm", "Thương hiệu", "Khuyến mãi", "Báo giá", "Liên hệ"];
 
     // 3. Mảng nhiều chiều chứa 8 sản phẩm
-    $defaultImg = "https://placehold.co/400x300/e7f1ff/0d6efd?text=Tech+Product";
+    $defaultImg = "images/default-product.svg";
     $products = [
         ["name" => "Laptop Gaming ASUS ROG Strix G16", "price" => 32990000, "image" => $defaultImg],
         ["name" => "MacBook Air M3 13 inch 2024", "price" => 27490000, "image" => $defaultImg],

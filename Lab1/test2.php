@@ -26,6 +26,7 @@
     echo "10 == '10': "; var_dump($soNguyen == $chuoiSo); echo "<br>";
     echo "10 === '10': "; var_dump($soNguyen === $chuoiSo); echo "<br>";
     echo "10 != '10': "; var_dump($soNguyen != $chuoiSo); echo "<br>";
+    echo "10 <> '10': "; var_dump($soNguyen <> $chuoiSo); echo "<br>";
     echo "10 !== '10': "; var_dump($soNguyen !== $chuoiSo); echo "<br>";
     /*
     * Comment:

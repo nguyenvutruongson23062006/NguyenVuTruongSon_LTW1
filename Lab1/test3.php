@@ -25,7 +25,7 @@ echo "<pre>Sau khi rtrim(): [" . rtrim($chuoi2) . "]</pre><hr>";
 // 3. Cắt chuỗi bằng substr() (khai báo chuỗi có > 30 ký tự)
 echo "<h3>3. Cắt chuỗi với hàm substr()</h3>";
 $chuoiDai = "Hoc lap trinh web PHP va MySQL co ban tai truong";
-echo "Chuỗi gốc (" . strlen($chuoiDai) . " ký tự): '$chuoiDai' <br>";
+echo "Chuỗi gốc (" . strlen($chuoiDai) . " byte): '$chuoiDai' <br>";
 
 // Lấy 10 ký tự đầu tiên (bắt đầu từ vị trí 0, lấy độ dài 10)
 $muoiKyTuDau = substr($chuoiDai, 0, 10);

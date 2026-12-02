@@ -1,3 +1,14 @@
-<?php $pageTitle = 'Giới thiệu | CodeLab'; require __DIR__ . '/includes/header.php'; ?>
-<main class="container py-5"><section class="content-card bg-white p-4 p-lg-5"><p class="section-kicker">Về CodeLab</p><h1 class="display-6 fw-bold">Một nơi để luyện tập và thử nghiệm.</h1><p class="lead text-secondary mt-3">CodeLab là website học tập minh họa cho môn Lập trình Web 1, tập trung vào những nền tảng cần thiết để xây dựng ứng dụng web bằng PHP.</p><div class="row g-4 mt-2"><div class="col-md-6"><h2 class="h5 fw-bold">Nội dung</h2><p class="text-secondary">Từ việc tổ chức mã nguồn thành phần, tái sử dụng hàm, làm quen với lớp và đối tượng đến nhận và xác thực dữ liệu biểu mẫu.</p></div><div class="col-md-6"><h2 class="h5 fw-bold">Người thực hiện</h2><p class="text-secondary mb-0">Nguyễn Vũ Trường Sơn<br>Lập trình Web 1 · Lab 3</p></div></div><a class="btn btn-primary mt-4" href="index.php">Trở về trang chủ</a></section></main>
+<?php $pageTitle = 'Giới thiệu | LTW1 Lab 3'; require __DIR__ . '/includes/header.php'; ?>
+<main class="container py-4">
+    <section class="content-card bg-white p-4">
+        <h1 class="h3 fw-bold">Giới thiệu</h1>
+        <p>
+            Đây là website thực hành môn Lập trình Web 1. Bài Lab 3 sử dụng PHP để
+            tách các thành phần giao diện, tạo hàm dùng chung, xây dựng lớp Student
+            và xử lý dữ liệu từ biểu mẫu.
+        </p>
+        <h2 class="h5 mt-4">Sinh viên thực hiện</h2>
+        <p class="mb-0">Nguyễn Vũ Trường Sơn</p>
+    </section>
+</main>
 <?php require __DIR__ . '/includes/footer.php'; ?>

@@ -1,0 +1,28 @@
+:root {
+    --ink: #263238;
+    --brand: #315f86;
+    --brand-dark: #263f52;
+    --wash: #f5f6f7;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--wash);
+    color: var(--ink);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.site-header { background: var(--brand-dark); }
+.navbar { padding: .5rem 0; }
+.navbar-brand { font-weight: 600; }
+.nav-link.active { color: #fff !important; text-decoration: underline; }
+.page-shell { flex: 1; }
+.content-card { border: 1px solid #dfe3e6; border-radius: 6px; }
+.site-footer { background: #e9ecef; color: #344054; border-top: 1px solid #d8dde2; }
+.table thead th { white-space: nowrap; }
+.form-label { font-weight: 600; }
+.required-mark { color: #b42318; }

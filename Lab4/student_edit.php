@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . '/dao/StudentDAO.php';
+require_once __DIR__ . '/dao/StudentDAOPDO.php';
 require_once __DIR__ . '/functions/student_validation.php';
 
 $id = filter_input(INPUT_GET, 'id', FILTER_VALIDATE_INT);
@@ -12,9 +12,9 @@ $studentDAO = null;
 $student = null;
 $databaseError = false;
 try {
-    $studentDAO = new StudentDAO();
+    $studentDAO = new StudentDAOPDO();
     $student = $studentDAO->getById($id);
-} catch (mysqli_sql_exception $exception) {
+} catch (PDOException $exception) {
     $databaseError = true;
 }
 
@@ -39,13 +39,14 @@ if (!$databaseError && $student && $_SERVER['REQUEST_METHOD'] === 'POST') {
                 $formData['phone'] !== '' ? $formData['phone'] : null,
                 $formData['gender']
             );
-            $studentDAO->update($id, $updatedStudent);
+            $updatedStudent->id = $id;
+            $studentDAO->update($updatedStudent);
             $studentDAO->close();
 
             header('Location: student_index.php?message=updated');
             exit;
-        } catch (mysqli_sql_exception $exception) {
-            $errors[] = $exception->getCode() === 1062
+        } catch (PDOException $exception) {
+            $errors[] = $exception->getCode() === '23000'
                 ? 'Mã sinh viên này đã được sử dụng.'
                 : 'Không thể cập nhật sinh viên. Hãy thử lại.';
         }

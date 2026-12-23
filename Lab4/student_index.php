@@ -1,14 +1,14 @@
 <?php
 $pageTitle = 'Danh sách sinh viên | Lab 4';
-require_once __DIR__ . '/dao/StudentDAO.php';
+require_once __DIR__ . '/dao/StudentDAOPDO.php';
 
 $students = [];
 $databaseError = false;
 try {
-    $studentDAO = new StudentDAO();
+    $studentDAO = new StudentDAOPDO();
     $students = $studentDAO->getAll();
     $studentDAO->close();
-} catch (mysqli_sql_exception $exception) {
+} catch (PDOException $exception) {
     $databaseError = true;
 }
 

@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . '/dao/StudentDAO.php';
+require_once __DIR__ . '/dao/StudentDAOPDO.php';
 require_once __DIR__ . '/functions/student_validation.php';
 
 $errors = [];
@@ -23,14 +23,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $formData['phone'] !== '' ? $formData['phone'] : null,
                 $formData['gender']
             );
-            $studentDAO = new StudentDAO();
+            $studentDAO = new StudentDAOPDO();
             $studentDAO->insert($student);
             $studentDAO->close();
 
             header('Location: student_index.php?message=added');
             exit;
-        } catch (mysqli_sql_exception $exception) {
-            $errors[] = $exception->getCode() === 1062
+        } catch (PDOException $exception) {
+            $errors[] = $exception->getCode() === '23000'
                 ? 'Mã sinh viên này đã tồn tại.'
                 : 'Không thể lưu sinh viên. Hãy kiểm tra kết nối cơ sở dữ liệu.';
         }

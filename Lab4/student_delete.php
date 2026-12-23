@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . '/dao/StudentDAO.php';
+require_once __DIR__ . '/dao/StudentDAOPDO.php';
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     header('Location: student_index.php');
@@ -13,7 +13,7 @@ if (!$id || $id < 1) {
 }
 
 try {
-    $studentDAO = new StudentDAO();
+    $studentDAO = new StudentDAOPDO();
     $student = $studentDAO->getById($id);
     if (!$student || !$studentDAO->delete($id)) {
         header('Location: student_index.php?message=delete_error');
@@ -23,7 +23,7 @@ try {
 
     header('Location: student_index.php?message=deleted');
     exit;
-} catch (mysqli_sql_exception $exception) {
+} catch (PDOException $exception) {
     header('Location: student_index.php?message=delete_error');
     exit;
 }

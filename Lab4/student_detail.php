@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . '/dao/StudentDAO.php';
+require_once __DIR__ . '/dao/StudentDAOPDO.php';
 
 $id = filter_input(INPUT_GET, 'id', FILTER_VALIDATE_INT);
 if (!$id || $id < 1) {
@@ -10,10 +10,10 @@ if (!$id || $id < 1) {
 $student = null;
 $databaseError = false;
 try {
-    $studentDAO = new StudentDAO();
+    $studentDAO = new StudentDAOPDO();
     $student = $studentDAO->getById($id);
     $studentDAO->close();
-} catch (mysqli_sql_exception $exception) {
+} catch (PDOException $exception) {
     $databaseError = true;
 }
 

@@ -1,3 +1,4 @@
 test.tmp
 error.log
 temp.php
+Lab4/testPDO/data/*.sqlite

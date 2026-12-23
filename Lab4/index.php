@@ -14,6 +14,7 @@ require __DIR__ . '/includes/header.php';
         <a class="btn btn-outline-secondary" href="database/nguyenvutruongson_mydb1.sql" download>
             Tải file SQL
         </a>
+        <a class="btn btn-outline-secondary" href="testPDO/test-pdo.php">Bài thực hành PDO</a>
         <div class="alert alert-info mt-4 mb-0">
             Trước khi mở danh sách, hãy tạo database bằng file SQL trong thư mục
             <code>database</code> nếu bạn chưa có database.
